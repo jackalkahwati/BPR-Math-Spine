@@ -2,7 +2,7 @@
 
 > **Status :** public draft | license MIT | contact <jack@thestardrive.com>
 >
-> **CURRENT CLAIM (BPR 2.0):** a **flavor-sector organizing framework** + a proposed, untested particle sector (gauged dihedral point group, Postulate 0d). The original "theory of everything" claim was withdrawn after a sealed, blind glueball benchmark falsified the 1.0 particle sector (2026). Flavor formulas are numerically unchanged under gauging (a kinematic relabeling, not a proof of survival under the interacting dynamics). The proposed sector supplies 2D non-Abelian anyons only; 4D SU(3) color, chiral Standard Model matter, and the particle spectrum are NOT established. Flavor-mode labels are conjectural and n_gen=3 is an input (2026-09-10 foundation repair).
+> **CURRENT STATUS (2026-12-30):** an exploratory project with **no established prediction that distinguishes it from standard physics**. The quark-mass formulas fail when masses are compared at one renormalization scale (m_t/m_c = 139 against 271 ± 8), the BPR 2.0 charge labels forbid observed quark mixing if the new symmetry is exact, and the 10⁻⁸ phonon and δ = 2 Casimir predictions are withdrawn. See the [whole-project review](doc/derivations/whole_project_review_2026-12-30.md) and [original-terms audit](doc/derivations/original_terms_audit_2026-12-30.md), which supersede stronger claims below. The "theory of everything" claim was withdrawn earlier in 2026 after a glueball benchmark failed.
 >
 > **BPR 2.0 (Path B)** → [`viz/bpr2-status.html`](viz/bpr2-status.html) *(honest status page: what changed from 1.0, the sealed glueball benchmark that forced it, milestones, and the two open decision points)* | proposal: [`doc/BPR2_PATH_B_NONABELIAN_GAUGE.md`](doc/BPR2_PATH_B_NONABELIAN_GAUGE.md)
 >
@@ -74,13 +74,15 @@
 >
 > **FOUNDATION PREREQUISITES (2026-09-13):** [current campaign and verification state](doc/derivations/foundation_prerequisites_2026-09-13.md). Independently reviewed results restrict exact short-interval conserved operators and bounded local encodings of higher-dimensional graphs into the ring; neither is a universal emergence no-go. The [common-foundation decision](doc/derivations/foundation_decision_2026-09-13.md) stops unsupported construction, while the [observation gate](doc/derivations/foundation_observation_gate_2026-09-13.md) finds no distinguishing prediction for the specified conventional/BPR response pair. Verification is ongoing; no revised starting physics or empirical validation is claimed.
 >
+> **CASE STUDY** → [`doc/CASE_STUDY.md`](doc/CASE_STUDY.md) *(how the theory came to look convincing, and which checks exposed it)*
+>
 > **NEGATIVE-FINDINGS REGISTRY** → [`doc/CLOSED_AND_DEPRECATED.md`](doc/CLOSED_AND_DEPRECATED.md) *(everything honestly closed: Riemann/GUE, glueball sector, refuted retrofits, fitted coefficients)*
 >
 > **Website :** [`bpr.thestardrive.com`](https://bpr.thestardrive.com) — interactive framework explorer, physics landscape, constant calculator, and experimental roadmap
 >
 > **COMPLETE FRAMEWORK** → [`doc/BPR_Complete_Framework.md`](doc/BPR_Complete_Framework.md) *(80-page unified document)*
 >
-> **PROPOSED EXPERIMENTAL DIRECTION**: Phonon-MEMS response tests. The historical 10⁻⁸ magnitude is not established by the conditional response calculation; microscopic coupling and experimental mode matching remain open.
+> **WITHDRAWN PREDICTION**: the phonon-MEMS shift of 10⁻⁸ rested on a units error and invalid enhancement factors ([audit](doc/derivations/original_terms_audit_2026-12-30.md)). A [superconducting resonator model](doc/derivations/original_premise_rebuild_2026-12-30.md) remains as conventional physics, not a test of BPR.
 >
 > **EXPERIMENTAL ROADMAP** → [`doc/EXPERIMENTAL_ROADMAP.md`](doc/EXPERIMENTAL_ROADMAP.md) *(10 concrete tests with falsification criteria)*
 >
@@ -139,7 +141,7 @@ cd website/public && python3 -m http.server 9001
 
 ## For Physicists: How to Read This
 
-BPR is a **testable framework** with explicit falsification criteria. See [EXPERIMENTAL_ROADMAP.md](doc/EXPERIMENTAL_ROADMAP.md) for concrete tests and [LIMITATIONS_AND_FALSIFICATION.md](doc/LIMITATIONS_AND_FALSIFICATION.md) for known limitations and BPR-unique vs shared predictions. One-page reviewer summary: [FOR_REVIEWERS.md](doc/FOR_REVIEWERS.md).
+BPR currently has no surviving prediction known to distinguish it from standard physics in the sectors audited so far. For historical criteria see [EXPERIMENTAL_ROADMAP.md](doc/EXPERIMENTAL_ROADMAP.md) for concrete tests and [LIMITATIONS_AND_FALSIFICATION.md](doc/LIMITATIONS_AND_FALSIFICATION.md) for known limitations and BPR-unique vs shared predictions. One-page reviewer summary: [FOR_REVIEWERS.md](doc/FOR_REVIEWERS.md).
 
 ---
 
@@ -149,11 +151,11 @@ BPR is a **testable framework** with explicit falsification criteria. See [EXPER
 |------------------|---------------|------------------|
 | Gravitational | λ ~ 10⁻⁹⁰ J·m² | 91 orders |
 | Electromagnetic | λ ~ 10⁻⁵⁴ | 50 orders |
-| **Phonon Collective** | **λ ~ 10⁻⁸** | **1-2 orders** |
+| Phonon Collective | **withdrawn** (was 10⁻⁸; units error) | not defined |
 
-**Mixing-angle and mass-ratio formulas are retained phenomenological relations with 1 stated continuous energy anchor (J) and 1 experimentally anchored integer (p, fixed by α), plus model choices, conjectural physical mode assignments, and empirical n_gen=3. PMNS coefficients 1.35 and 3.5 are fitted; this is not a complete parameter count or a first-principles flavor derivation. The Casimir/CCR exponent δ = 2 (Eq 7) is derived under Postulate 0c (Quasicrystalline Projection) from the unit-Pisot inflation, not fitted — superseding the earlier δ ≈ 1.37, which required a tuned vertex-operator charge. δ = 2 is a falsifiable prediction (a Casimir measurement near 2 supports the projection, near 1.37 refutes it). See [LIMITATIONS_AND_FALSIFICATION.md §9](doc/LIMITATIONS_AND_FALSIFICATION.md) for honest parameter accounting.**
+**Mixing-angle and mass-ratio formulas are retained phenomenological relations with 1 stated continuous energy anchor (J) and 1 experimentally anchored integer (p, fixed by α), plus model choices, conjectural physical mode assignments, and empirical n_gen=3. PMNS coefficients 1.35 and 3.5 are fitted; this is not a complete parameter count or a first-principles flavor derivation. The Casimir exponent claims (δ = 2 and the earlier δ ≈ 1.37) were withdrawn on 2026-12-30. See [LIMITATIONS_AND_FALSIFICATION.md §9](doc/LIMITATIONS_AND_FALSIFICATION.md) for honest parameter accounting.**
 
-The phonon collective channel (combining mode enhancement, coherent phases, and resonator Q-factor) brings BPR within plausible experimental reach.
+The phonon channel was withdrawn on 2026-12-30 and the electromagnetic value above contains the same units error; see the [audit](doc/derivations/original_terms_audit_2026-12-30.md).
 
 ---
 
@@ -493,7 +495,7 @@ Pull requests must:
 - [x] **Equation (4)**: Information integration with IIT (`information.py`)
 - [x] **Equation (5)**: Six-factor consciousness coupling (`information.py`)
 - [x] **Equation (6a/6b)**: Field equations with conservation verification
-- [x] **Equation (7)**: Casimir prediction with derived δ = 2 (Postulate 0c; earlier δ ≈ 1.37 fit superseded) (`casimir.py`)
+- [x] **Equation (7)**: Casimir deviation formula, implemented; its δ = 2 and δ ≈ 1.37 values are withdrawn as predictions (`casimir.py`)
 - [x] **E₈ embedding**: Complete group theory implementation (`notebooks/04_e8_index.ipynb`)
 - [x] **Thin-shell analytics**: SymPy benchmark (`scripts/thin_shell_benchmark.py`)
 - [x] **FEniCS integration**: Multiple installation paths + fallback modes

@@ -10,8 +10,8 @@
 <section><div class="wrap">
   <div class="grid">
     <div class="card"><div class="big">87</div><p>quantities benchmarked against published data by <code>scripts/benchmark_predictions.py</code>. 51 are numeric comparisons; 36 are bounds or structural statements.</p></div>
-    <div class="card"><div class="big">51 / 51</div><p>numeric comparisons within 2σ or the stated tolerance. This includes many results that standard physics also predicts.</p></div>
-    <div class="card"><div class="big">7</div><p>predictions the project classes as genuinely unique to BPR, meaning standard physics makes no prediction or a different one.</p></div>
+    <div class="card"><div class="big">51 / 51</div><p>numeric comparisons within 2σ or the stated tolerance. This includes many results that standard physics also predicts, and quark masses compared at mismatched scales. It is not evidence for BPR.</p></div>
+    <div class="card"><div class="big">6</div><p>remaining claims that differ from standard physics. A seventh, the Casimir exponent, was withdrawn in December 2026.</p></div>
     <div class="card"><div class="big">1,655</div><p>tests passing in the repository as of September 2026. A passing test suite checks internal consistency, not truth.</p></div>
   </div>
 </div></section>
@@ -52,7 +52,15 @@
     <tr><td>Neutrino ordering</td><td class="num">normal</td><td class="num">slight preference</td><td class="num">open</td><td><span class="tag ok">derived</span> <span class="small dim">from p ≡ 1 mod 4</span></td></tr>
     <tr><td>Koide parameter Q</td><td class="num">2/3</td><td class="num">0.66666</td><td class="num">—</td><td><span class="tag info">consistent</span> <span class="small dim">asserted, not derived; mechanism withdrawn with the ℓ = 1 argument</span></td></tr>
   </table></div>
-  <p class="small dim">Quark references are quoted at different scales (u, d, s at MS-bar 2 GeV; c and b at their own mass scales; t as a pole-mass reference). Comparisons across them need a stated scheme, which the current code does not enforce.</p>
+  <div class="callout bad"><p><strong>The quark rows above do not survive a like-for-like comparison.</strong> Their references are quoted at different scales. At one common scale (M<sub>Z</sub>):</p></div>
+  <div class="scroll"><table class="tbl">
+    <tr><th>Ratio</th><th class="num">BPR</th><th class="num">Measured</th></tr>
+    <tr><td>m<sub>t</sub>/m<sub>c</sub></td><td class="num">139</td><td class="num">271 ± 8</td></tr>
+    <tr><td>m<sub>t</sub>/m<sub>b</sub></td><td class="num">41.5</td><td class="num">59.3 ± 0.6</td></tr>
+    <tr><td>m<sub>b</sub>/m<sub>s</sub></td><td class="num">44.7</td><td class="num">53.4 ± 4.7</td></tr>
+    <tr><td>m<sub>s</sub>/m<sub>d</sub></td><td class="num">19.8</td><td class="num">19.9 ± 2.2</td></tr>
+  </table></div>
+  <p class="small dim">Method and sources: <a href="https://github.com/jackalkahwati/BPR-Math-Spine/blob/main/doc/derivations/whole_project_review_2026-12-30.md" rel="noopener">December review</a>.</p>
 </div></section>
 
 <section><div class="wrap">
@@ -69,13 +77,12 @@
 </div></section>
 
 <section><div class="wrap">
-  <h2>Genuinely unique predictions</h2>
-  <p>These are the places where BPR says something the Standard Model and general relativity do not. They are the results worth testing.</p>
+  <h2>Claims that differ from standard physics</h2>
+  <p>These are the places where BPR says something the Standard Model and general relativity do not. Listing here does not mean a derivation has been independently checked. The Casimir exponent was withdrawn in December 2026.</p>
   <div class="scroll"><table class="tbl">
     <tr><th>Prediction</th><th>BPR</th><th>Standard physics</th></tr>
     <tr><td>Neutrino mass ordering</td><td>Normal</td><td>Either allowed</td></tr>
     <tr><td>Neutrino nature</td><td>Dirac; no neutrinoless double beta decay</td><td>Majorana allowed</td></tr>
-    <tr><td>Casimir exponent δ</td><td>2</td><td>No correction</td></tr>
     <tr><td>Born rule deviation κ</td><td>~10⁻⁵</td><td>Exact</td></tr>
     <tr><td>Lorentz violation |δc/c|</td><td>~3 × 10⁻²¹</td><td>Zero</td></tr>
     <tr><td>m<sub>s</sub>/m<sub>d</sub></td><td>20.0 (conjectural labels)</td><td>No prediction</td></tr>

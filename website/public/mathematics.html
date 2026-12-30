@@ -112,9 +112,10 @@
 
 <section><div class="wrap">
   <h2>7. The Casimir prediction</h2>
-  <p>The one laboratory-scale prediction that has been in the framework since the beginning is a deviation in the Casimir force at sub-micron separation:</p>
-  <div class="eq">$$\frac{\Delta F}{F_{\text{Casimir}}} = \delta\left(\frac{\lambda_{\text{eff}}}{R}\right)^2,\qquad \delta = 2\Delta_\phi = 2$$</div>
-  <p>The exponent δ = 2 is derived under Postulate 0c (a quasicrystalline projection with unit Pisot inflation, Δ<sub>φ</sub> = 1). An earlier fitted value δ ≈ 1.37 is superseded and would now count as a refutation if measured. The phonon-collective channel brings the predicted coupling to about 10⁻⁸, one to two orders of magnitude from current MEMS sensitivity. Implementation: <code>bpr/recursive_boundary.py</code>.</p>
+  <p><strong>Withdrawn in December 2026.</strong> Earlier versions predicted a Casimir deviation with exponent δ = 1.37, then δ = 2, and a phonon coupling near 10⁻⁸.</p>
+  <p>Postulate 0 requires the boundary action to be scale invariant. For the kinetic term on a boundary of dimension <em>d</em> this fixes</p>
+  <div class="eq">$$\Delta_\phi=\frac{d-2}{2},\qquad \delta=2\Delta_\phi=d-2=1\quad(d=3).$$</div>
+  <p>That excludes both 1.37 and 2, and standard dimensional analysis gives the same value, so it does not test BPR. The original boundary coupling also reduces to a kinetic term and produces no Casimir shift. The phonon estimate used a force as an electric field and multiplied by factors that do not apply. Working: <a href="https://github.com/jackalkahwati/BPR-Math-Spine/blob/main/doc/derivations/original_terms_audit_2026-12-30.md" rel="noopener">terms audit</a>.</p>
 </div></section>
 
 <section><div class="wrap">

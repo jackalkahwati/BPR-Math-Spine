@@ -1,5 +1,7 @@
 # Boundary Phase Resonance (BPR): Mathematical Synopsis
 
+> **2026-12-30:** Superseded in part. Quark-mass ratios fail at a common scale, δ = 2 and the 10⁻⁸ phonon shift are withdrawn, and the doubly-heavy baryon values are measured splittings times a chosen 4/3 inside the lattice range, so agreement would not favor BPR. See the [whole-project review](derivations/whole_project_review_2026-12-30.md) and [original-terms audit](derivations/original_terms_audit_2026-12-30.md).
+
 **Author**: Jack Al-Kahwati (July 2025)  
 **Contact**: jack@thestardrive.com
 

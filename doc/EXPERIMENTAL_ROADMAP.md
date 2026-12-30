@@ -1,5 +1,7 @@
 # BPR Experimental Roadmap
 
+> **2026-12-30:** Superseded in part. Quark-mass ratios fail at a common scale, δ = 2 and the 10⁻⁸ phonon shift are withdrawn, and the doubly-heavy baryon values are measured splittings times a chosen 4/3 inside the lattice range, so agreement would not favor BPR. See the [whole-project review](derivations/whole_project_review_2026-12-30.md) and [original-terms audit](derivations/original_terms_audit_2026-12-30.md).
+
 > **Version:** 0.8.0 (May 2026 — added muon g-2 first-principles test)
 > **Purpose:** Concrete experimental tests that can confirm or falsify BPR predictions.
 > **Policy:** Every test lists the BPR prediction, the experiment, the sensitivity needed,

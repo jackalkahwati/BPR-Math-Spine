@@ -1,5 +1,7 @@
 # BPR 2.0 Path B — Gauging the Frozen Point Group (Postulate 0d, PROPOSED v0.1)
 
+> **2026-12-30:** M3 is no longer a pass. With charges l mod n, an exact D_n and a neutral W, V_tb = 0 for every allowed n; it is measured near 1. Path B needs a charged W or a broken symmetry, neither specified. See the [whole-project review](derivations/whole_project_review_2026-12-30.md).
+
 > **Status: PROPOSED, not merged into the frozen core.** This is the structural
 > revision chosen after the glueball benchmark closed: not a patch to the
 > failed sector, but a rebuild that promotes non-Abelian structure the theory

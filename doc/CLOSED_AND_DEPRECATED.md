@@ -40,6 +40,19 @@ incompatible with generic random-matrix statistics in every natural
 construction tested (Hermitian and unitary). This is the most substantive
 negative finding of the project.
 
+### Added 2026-12-30
+
+| Item | Status | Reason |
+|---|---|---|
+| Quark-mass formulas | **FAILED** | m_t/m_c = 139 against 271 ± 8, m_t/m_b = 41.5 against 59.3 ± 0.6 at M_Z |
+| Path B flavor charges (M3) | **CONFLICT** | Exact D_n with a neutral W forbids V_tb |
+| Phonon-MEMS shift 10⁻⁸ | **WITHDRAWN** | Units error; invalid multipliers |
+| Casimir δ = 2 | **WITHDRAWN** | Postulate 0 gives δ = 1, as does standard dimensional analysis |
+| Wave condensation into k = 0 | **WITHDRAWN** | 7.9% average over 16 seeds against 7.7% equal share |
+| Prime-enhanced or amplified gravity | **CLOSED** | Within GR, conservation, isolated steady systems |
+
+Details: [whole-project review](derivations/whole_project_review_2026-12-30.md), [original-terms audit](derivations/original_terms_audit_2026-12-30.md), [gravity note](derivations/phase_gravity_bridge_2026-12-30.md).
+
 ## 2. Refuted retrofits (artifacts we engaged with that didn't survive)
 
 | Artifact | Verdict | Where |

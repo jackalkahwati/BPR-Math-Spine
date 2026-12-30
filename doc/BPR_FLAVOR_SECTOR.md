@@ -1,5 +1,7 @@
 # BPR Flavor Sector — Headline Predictions
 
+> **2026-12-30:** Superseded in part. Quark-mass ratios fail at a common scale, δ = 2 and the 10⁻⁸ phonon shift are withdrawn, and the doubly-heavy baryon values are measured splittings times a chosen 4/3 inside the lattice range, so agreement would not favor BPR. See the [whole-project review](derivations/whole_project_review_2026-12-30.md) and [original-terms audit](derivations/original_terms_audit_2026-12-30.md).
+
 > **Status:** This is the framework's strongest content for outside-physicist
 > evaluation. Repackages BPR's phenomenological flavor-sector formulas and candidate predictions
 > (quark mass ratios, CKM, CP phase, doubly-heavy baryons) in the same
