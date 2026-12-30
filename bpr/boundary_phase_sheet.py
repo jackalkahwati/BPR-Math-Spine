@@ -41,3 +41,32 @@ def exact_mode_speed(d: float, lam: float, q: float) -> float:
     from scipy.optimize import brentq
     g = lambda k: (lambda kap: kap * -np.expm1(-kap * d) - 2 * lam * k**2)(np.sqrt(q*q - k*k))
     return c * brentq(g, 0.0, q * (1 - 1e-14)) / q
+
+
+# --- device: two equal films, thickness t, dielectric gap d, half-wave length L ---
+
+def film_length(lam_L, t):
+    """Effective length per film, any thickness; -> lam_L^2/t when t << lam_L."""
+    return lam_L / np.tanh(t / lam_L)
+
+
+def two_fluid(lam0, T, Tc):
+    return lam0 / np.sqrt(1 - (np.asarray(T) / Tc) ** 4)
+
+
+def device_frequency(d, t, lam_L, eps_r, L):
+    return c / np.sqrt(eps_r * (1 + 2 * film_length(lam_L, t) / d)) / (2 * L)
+
+
+def shift(f_cold, f_warm):
+    """y-1 = (f_cold/f_warm)^2 - 1 = 2[Lam(T)-Lam0]/(d+2 Lam0).
+    Independent of eps_r and L if both are temperature independent."""
+    return (np.asarray(f_cold) / np.asarray(f_warm)) ** 2 - 1
+
+
+def predict_third(d1, d2, d3, y1, y2):
+    """From shifts at gaps d1,d2 predict the shift at d3 with no free parameter.
+    Also returns Lam0. Works at each temperature without a lam(T) model."""
+    r = y1 / y2                                   # (d2+2Lam0)/(d1+2Lam0)
+    lam0 = (d2 - r * d1) / (2 * (r - 1))
+    return y1 * (d1 + 2 * lam0) / (d3 + 2 * lam0), lam0
