@@ -21,6 +21,10 @@ integral T^ii = 0 and M_active = E_total/c^2. The derivation never refers to the
 substrate, so no spectrum, prime or otherwise, changes the ratio. If the energy to
 change theta comes from on board, E_total and the far monopole field do not change.
 
+Scope: this fixes the far-field monopole only. Moving energy or stress around
+inside the system does change nearby fields and higher multipoles, as in ordinary
+gravity, with sources still limited to the stress-energy actually present.
+
 ## G06: primes are invisible in the nearest-neighbour substrate
 For N sites, the exact mode sum gives, in units hbar c/L,
 
@@ -31,11 +35,13 @@ N = 104761. Prime and composite N lie on one curve. Keeping only prime-numbered
 modes fails instead: sum p exp(-pt) ~ 1/(t^2 ln(1/t)), not a power divergence, and
 the prime zeta function has a natural boundary at Re s = 0, so the value at s = -1
 that zeta regularization needs does not exist. Couplings built from other
-arithmetic functions are not covered here, but G05 still bounds them.
+arithmetic functions, or other topologies, are not covered here. Under the G05
+assumptions they cannot raise the far-field monopole above E_total/c^2 either.
 
 ## G08: no self-propulsion
 For an isolated system P is conserved and the centre of energy moves uniformly.
-Sustained thrust needs momentum carried away; for radiation F <= P/c (3.3 nN/kW).
+Sustained thrust needs momentum carried away; for radiation F <= P/c (3.34 micronewtons per kW, perfectly
+collimated; an earlier version of this note said nanonewtons, a factor 1000 error).
 Pushing on external matter or fields remains allowed.
 
 ## G07
@@ -47,3 +53,8 @@ Not excluded for a region; the complete apparatus must have positive total energ
 Change (a): let the field alter gravity itself, e.g. F(phi) R. That is
 scalar-tensor gravity, already tightly tested (Cassini: |gamma-1| ~ 1e-5), and it
 needs an added coupling that BPR does not supply.
+
+## Status of the resonator test
+`bpr/boundary_phase_sheet.py` is the conventional thin-superconductor model, so
+agreement cannot distinguish BPR from existing physics. It becomes a BPR test only
+if BPR first derives a deviation of stated size and form.
