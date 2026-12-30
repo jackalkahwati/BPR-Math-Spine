@@ -3,7 +3,7 @@ import os; os.environ["OMP_NUM_THREADS"]="1"
 import sys,time,pickle,warnings; warnings.filterwarnings("ignore"); sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from so10_fit import *; import json
 load=lambda:[(d['chi2'],np.array(d['x'])) for d in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'so10_best.json')))]
- from multiprocessing import Pool
+from multiprocessing import Pool
 T=targets(); A=load()[:24]
 def pr(x):
     q=predictions(x,T); return q
