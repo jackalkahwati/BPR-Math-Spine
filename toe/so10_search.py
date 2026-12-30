@@ -1,4 +1,4 @@
-"""Population search. Usage: so10_search.py SECONDS (two walks continue from so10_best.json, two start fresh)."""
+"""Population search. Usage: so10_search.py SECONDS (two walks continue from so10_best.json, two start fresh; use 45+ seconds)."""
 import os; os.environ["OMP_NUM_THREADS"]="1"
 import sys,time,pickle,warnings; warnings.filterwarnings("ignore"); sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from so10_fit import *; import json
@@ -25,13 +25,13 @@ def walk(X,T,g,lim):
 def work(k):
     T=targets(); g=np.random.default_rng(100+k)
     if k<2: X=load()[k::2][:16]
-    else: X=sorted([one((10000*k+i,T)) for i in range(250)],key=lambda z:z[0])[:16]
+    else: X=sorted([one((10000*k+i,T)) for i in range(120)],key=lambda z:z[0])[:16]
     return walk(X,T,g,LIM-(time.time()-T0))
 if __name__=='__main__':
     with Pool(4) as p: O=p.map(work,range(4),chunksize=1)
     T=targets()
     for k,(X,l) in enumerate(O):
-        print(k,'fresh' if k>1 else 'cont',l[::max(1,len(l)//8)],l[-1]); 
+        print(k,'fresh' if k>1 else 'cont',l[::max(1,len(l)//8)],l[-1:]); 
         for c,x in X[:2]:
             q=predictions(x,T); print('  ',round(c,2),'delta',round(q['delta']),'s23^2',round(q['s23sq'],3),'m',np.round(q['m'],2),'MR',['%.1e'%v for v in q['MR']],'s',np.round(x[16:],2))
     A=sorted(sum([o[0] for o in O],[]),key=lambda z:z[0]); print('pulls',resid(A[0][1],T))
